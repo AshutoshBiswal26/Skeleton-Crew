@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Halloween Theme */
+body.halloween {
+  background: linear-gradient(135deg, #1a0b2e 0%, #2d1b4e 100%);
+  color: #f0e6ff;
+}
+
+body.halloween .card {
+  background: linear-gradient(135deg, #2d1b4e 0%, #1a0b2e 100%);
+  border: 2px solid #ff6b35;
+  box-shadow: 0 0 20px rgba(255, 107, 53, 0.3);
+}
+
+body.halloween .btn-primary {
+  background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+  box-shadow: 0 4px 15px rgba(255, 107, 53, 0.4);
+}
+
+body.halloween .btn-primary:hover {
+  background: linear-gradient(135deg, #f7931e 0%, #ff6b35 100%);
+}
+
+body.halloween input,
+body.halloween textarea,
+body.halloween select {
+  background: #1a0b2e;
+  border: 2px solid #ff6b35;
+  color: #f0e6ff;
+}
+
+body.halloween .epic-header {
+  background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+}
+
+body.halloween .task-item {
+  background: #2d1b4e;
+  border-left: 4px solid #ff6b35;
+}
